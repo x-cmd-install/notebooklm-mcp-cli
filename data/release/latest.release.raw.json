@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/459758519",
-  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/459758519/assets",
-  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/459758519/assets{?name,label}",
-  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.9",
-  "id": 459758519,
+  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/464084786",
+  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/464084786/assets",
+  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/464084786/assets{?name,label}",
+  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.10",
+  "id": 464084786,
   "author": {
     "login": "jacob-bd",
     "id": 47641890,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQtfMFM4bZ1u3",
-  "tag_name": "v0.16.9",
+  "node_id": "RE_kwDOQtfMFM4bqV8y",
+  "tag_name": "v0.16.10",
   "target_commitish": "main",
-  "name": "v0.16.9: source URLs, citation IDs, and safer imports",
+  "name": "v0.16.10",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-26T18:10:08Z",
-  "updated_at": "2026-11-26T18:12:04Z",
-  "published_at": "2026-11-26T18:10:15Z",
+  "created_at": "2026-11-30T23:45:52Z",
+  "updated_at": "2026-11-30T23:47:59Z",
+  "published_at": "2026-11-30T23:46:04Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/797131224",
-      "id": 797131224,
-      "node_id": "RA_kwDOQtfMFM4vg0HY",
-      "name": "notebooklm-mcp-0.16.9.mcpb",
+      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/814961462",
+      "id": 814961462,
+      "node_id": "RA_kwDOQtfMFM4wk1M2",
+      "name": "notebooklm-mcp-0.16.10.mcpb",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -66,15 +66,14 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 2607,
-      "digest": "sha256:64c40ccc5226fed5bb2c8ac65d2e3dcf25e1306c5679d6e22273763fa0d4159e",
-      "download_count": 34,
-      "created_at": "2026-11-26T18:12:04Z",
-      "updated_at": "2026-11-26T18:12:04Z",
-      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.16.9/notebooklm-mcp-0.16.9.mcpb"
+      "digest": "sha256:592b02985886b141b8bfedd38587466b11bbf1e3868a92fcbe8e1ea04b3dbbe1",
+      "download_count": 24,
+      "created_at": "2026-11-30T23:47:59Z",
+      "updated_at": "2026-11-30T23:47:59Z",
+      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.16.10/notebooklm-mcp-0.16.10.mcpb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.16.9",
-  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.16.9",
-  "body": "### Added\n\n- Notebook details include original URLs for web, YouTube, and URL-backed PDF sources when NotebookLM supplies them. ([#417](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/417))\n- Query citations expose the provider's passage identifier as optional `chunk_id` metadata. The identifier may repeat or change between queries. ([#418](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/418))\n\n### Fixed\n\n- Firefox login closes cookie database handles promptly, avoids blocking on unread browser output, and waits for a force-stopped Firefox process to exit. ([#423](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/423))\n- Cookie import accepts Chrome's Windows “Copy as cURL (cmd)” format while preserving literal carets in other cURL inputs and keeping the hint for cookie-file arguments. ([#416](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/416))\n- Incremental artifact downloads preserve files another download has already published, including exports saved under a PDF filename. ([#420](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/420))\n- Research status reports when an automatic import is unconfirmed. Automatic import requires the original task ID to match the completed provider task. A durable claim prevents repeat attempts within the same local profile and storage directory. ([#419](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/419))\n\n### Changed\n\n- Offline tests use temporary app-data and storage directories. Strict mode detects changes to real profile storage, and authenticated end-to-end tests require an explicit opt-in. ([#422](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/422))\n- GitHub Actions now uses `astral-sh/setup-uv` 10.4.0 for CI, release checks, and publishing. ([#413](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/413))\n\n### Credits\n\n- Thanks to **@FFXFF1** for the Firefox login fix ([#423](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/423)) and **@goranai** for Windows cURL cookie import ([#416](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/416)).\n- Thanks to **@insane66613** for source URLs ([#417](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/417)), citation IDs ([#418](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/418)), research auto-import ([#419](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/419)), download protection ([#420](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/420)), and test isolation ([#422](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/422)).\n",
-  "mentions_count": 3
+  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.16.10",
+  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.16.10",
+  "body": null
 }
