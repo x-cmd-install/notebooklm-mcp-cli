@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/478405501",
-  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/478405501/assets",
-  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/478405501/assets{?name,label}",
-  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.19.0",
-  "id": 478405501,
+  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/478836495",
+  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/478836495/assets",
+  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/478836495/assets{?name,label}",
+  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.19.2",
+  "id": 478836495,
   "author": {
     "login": "jacob-bd",
     "id": 47641890,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQtfMFM4cg-N9",
-  "tag_name": "v0.19.0",
+  "node_id": "RE_kwDOQtfMFM4cincP",
+  "tag_name": "v0.19.2",
   "target_commitish": "main",
-  "name": "v0.19.0",
+  "name": "v0.19.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-11T15:23:50Z",
-  "updated_at": "2026-12-11T15:26:26Z",
-  "published_at": "2026-12-11T15:24:39Z",
+  "created_at": "2026-12-11T21:06:45Z",
+  "updated_at": "2026-12-11T21:08:43Z",
+  "published_at": "2026-12-11T21:06:49Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/865973837",
-      "id": 865973837,
-      "node_id": "RA_kwDOQtfMFM4znbZN",
-      "name": "notebooklm-mcp-0.19.0.mcpb",
+      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/867265008",
+      "id": 867265008,
+      "node_id": "RA_kwDOQtfMFM4zsWnw",
+      "name": "notebooklm-mcp-0.19.2.mcpb",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,15 +65,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2618,
-      "digest": "sha256:7be4112808d19e658ad4802dbc945e3ca341068da1acf7d88eba8c822c3e1ace",
-      "download_count": 2,
-      "created_at": "2026-12-11T15:26:25Z",
-      "updated_at": "2026-12-11T15:26:25Z",
-      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.19.0/notebooklm-mcp-0.19.0.mcpb"
+      "size": 2616,
+      "digest": "sha256:4ff5a0657bfda838ab3fdceebdcd58308a383ab1fbf8c7d346c087fc487dbacd",
+      "download_count": 10,
+      "created_at": "2026-12-11T21:08:43Z",
+      "updated_at": "2026-12-11T21:08:43Z",
+      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.19.2/notebooklm-mcp-0.19.2.mcpb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.19.0",
-  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.19.0",
-  "body": "## What's Changed\n\n### Added\n- **Direct per-page PNG image downloads for comics and slide decks** (no PDF-to-image conversion required):\n  - **CLI:** `nlm download comic <notebook> --format png [--pages 1,3-5]` and `nlm download slide-deck <notebook> --format png [--pages 1,3-5]` (plus `nlm download slides` and bulk `nlm download all --comic-format png --slide-format png`). PDF and PPTX remain the defaults.\n  - **MCP:** `download_artifact` now accepts `comic_format=\"png\"`, `slide_deck_format=\"png\"`, and optional `pages` (`[2, 4]` or `\"1,3-5\"`), returning `files`, `page_count`, and per-page dimensions and captions for AI visual inspection. `download_all_artifacts` also accepts `comic_format=\"png\"` and `slide_deck_format=\"png\"`.\n- **`slide_deck_page_count` in Studio status** alongside `comic_page_count`.\n\n### Changed\n- **Enhanced bundled AI skill and Studio prompting guides** (`SKILL.md`, `references/studio-prompting-guide.md`, `references/studio-prompt-examples.md`):\n  - Added use-case optimization presets for comics and slide decks so AI agents can suggest a tailored creative direction or ask one focused question before generating.\n  - Added a two-step script grounding workflow for tight comic pacing.\n  - Documented the end-to-end visual review-and-revise loop: download native PNGs, inspect for hallucinations/typos/visual slop, run `studio_revise` on only affected pages or slides, and re-download only revised `pages` to verify fixes.\n\n**Full Changelog**: https://github.com/jacob-bd/gemini-notebook-mcp-cli/compare/v0.18.2...v0.19.0\n"
+  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.19.2",
+  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.19.2",
+  "body": "### Changed\n- Hardened the bundled AI skill (`SKILL.md` and `references/studio-prompting-guide.md`) for comic creation and multi-page revisions:\n  - Prompt agents to confirm **comic length** (`one_page`, `medium` ~5 pages, or `long` ~12 pages) whenever the user has not already specified it, instead of silently defaulting to `medium`.\n  - Document Google's half-resolution comic revision behavior (`~756×1344` on revised pages vs. `1512×2688` on untouched pages), instructing agents to check per-page dimensions after revision, flag mismatched PDF page sizes, offer a uniform-page-size local PDF rebuild, and batch fixes into a single round (or regenerate fresh when most pages need edits).\n  - Instruct agents to offer post-approval cleanup of superseded revision drafts (`Title`, `Title (2)`, etc. — with explicit user confirmation before irreversible deletion) and renaming the final artifact to drop the `(2)`/`(3)` suffix."
 }
