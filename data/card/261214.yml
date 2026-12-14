@@ -1,0 +1,115 @@
+about:
+  description: "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills."
+  license: MIT
+  homepage: 
+  head: 97a2219
+  archived: false
+  latestVersion: "v0.19.4"
+  latestRelease: "v0.19.4"
+  latestPrerelease: ""
+  collectedAt: 2026-12-14T14:40:48Z
+timeline:
+  created: 2025-12-23
+  lastCommit: 2026-12-13
+  lastVersion: 2026-12-13
+  lastRelease: 2026-12-13
+  lastPrerelease: 
+popularity:
+  star: 6729
+  watcher: 45
+  fork: 1005
+  release: 180
+  contributor: 70
+  pullRequest: 248
+  issue: 193
+language:
+  Python: 3774753
+totalBytes: 3774753
+recent:
+  last30d:
+    since: 2026-11-14
+    release: 13
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-15
+    release: 21
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-15
+    release: 33
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-17
+    release: 66
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-19
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2024-12-24
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 180
+  mergedPR: 195
+  openPR: 1
+  closedIssue: 193
+  openIssue: 0
+  commit: 1066
+---
+path: /home/runner/.x-repo/github.com/jacob-bd/notebooklm-mcp-cli
+collectedAt: 2026-12-14T14:40:52Z
+loc:
+  Python:
+    code: 81791
+    comments: 3014
+    blanks: 16072
+    files: 343
+  Json:
+    code: 84
+    comments: 0
+    blanks: 0
+    files: 2
+  Toml:
+    code: 80
+    comments: 5
+    blanks: 13
+    files: 1
+  Markdown:
+    code: 0
+    comments: 10322
+    blanks: 4423
+    files: 44
+total:
+  code: 84376
+  comments: 13969
+  blanks: 20887
+  files: 390
+---
+
+---
