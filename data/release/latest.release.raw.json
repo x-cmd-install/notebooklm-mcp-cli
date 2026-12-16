@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/482468039",
-  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/482468039/assets",
-  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/482468039/assets{?name,label}",
-  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.19.5",
-  "id": 482468039,
+  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/484003237",
+  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/484003237/assets",
+  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/484003237/assets{?name,label}",
+  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.20.1",
+  "id": 484003237,
   "author": {
     "login": "jacob-bd",
     "id": 47641890,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQtfMFM4cweDH",
-  "tag_name": "v0.19.5",
+  "node_id": "RE_kwDOQtfMFM4c2U2l",
+  "tag_name": "v0.20.1",
   "target_commitish": "main",
-  "name": "v0.19.5",
+  "name": "v0.20.1 — Visualizer Video Downloads, Direct Artifact Share Links & Full Immersive Metadata",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-14T23:56:55Z",
-  "updated_at": "2026-12-14T23:59:08Z",
-  "published_at": "2026-12-14T23:56:57Z",
+  "created_at": "2026-12-15T22:54:27Z",
+  "updated_at": "2026-12-15T22:59:25Z",
+  "published_at": "2026-12-15T22:57:32Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/882386802",
-      "id": 882386802,
-      "node_id": "RA_kwDOQtfMFM40mCdy",
-      "name": "notebooklm-mcp-0.19.5.mcpb",
+      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/887560579",
+      "id": 887560579,
+      "node_id": "RA_kwDOQtfMFM405xmD",
+      "name": "notebooklm-mcp-0.20.1.mcpb",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,15 +65,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2617,
-      "digest": "sha256:d5889708312fcb61bf54fc71ad7c72d9b60492f85b1067d3307ee9e3aeda21c0",
-      "download_count": 17,
-      "created_at": "2026-12-14T23:59:07Z",
-      "updated_at": "2026-12-14T23:59:07Z",
-      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.19.5/notebooklm-mcp-0.19.5.mcpb"
+      "size": 2615,
+      "digest": "sha256:08f28470e4fc93938d38d65835e931fbd4775be5da2fac47139bb3cbd1d2ec76",
+      "download_count": 2,
+      "created_at": "2026-12-15T22:59:25Z",
+      "updated_at": "2026-12-15T22:59:25Z",
+      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.20.1/notebooklm-mcp-0.20.1.mcpb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.19.5",
-  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.19.5",
-  "body": "### Fixed\n\n- **Recover completed answers after a chat disconnect.** If a consumer chat stream drops, the CLI and MCP server can retrieve the saved answer and citations from chat history without resending the question. Recovery checks for up to 60 seconds within the remaining query budget. If the match is ambiguous or the answer arrives too late, you still get the original connection error. Thanks to [@flywinger](https://github.com/flywinger) for reproducing the issue and contributing the fix in [#449](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/449).\n"
+  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.20.1",
+  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.20.1",
+  "body": "### Added\n\n- **Download Audio Overviews as Visualizer Video (`.mp4`):**\n  - Added `audio_format=\"video\"` to MCP `download_artifact` (default remains `\"audio\"` for `.m4a`) and `--video` / `--format video` to CLI `nlm download audio` (mirrored in `nlm download audio` verb parity). Downloads Google's `video/mp4` visualizer stream from Audio Overviews (such as Immersive Audio) when available, matching Gemini Notebook's \"Download video\" menu action.\n  - Added extension validation (rejecting `.m4a`/`.mp3` when downloading visualizer video) and a clear hint when an audio artifact has no visualizer stream.\n- **Direct Artifact Sharing Links (`artifact_id`):**\n  - Added optional `artifact_id` to MCP `notebook_share_status`, `notebook_share_public`, `notebook_share_invite`, and `notebook_share_batch`, and `--artifact-id` / `--id` to CLI `nlm share status`, `public`, `private`, `invite`, and `batch` (plus `--json` on `public` and `private`).\n  - Returns the direct artifact link (`{base_url}/notebook/{notebook_id}/artifact/{artifact_id}`, matching Gemini Notebook's \"Share\" / \"Open in new tab\" route) along with the access note that only people who can view the notebook can view the shared artifact.\n- **Full \"View prompt and sources\" & Immersive Audio Metadata in `studio_status`:**\n  - Exposed `artifact_url`, `audio_video_url`, `show_description`, `speaker_descriptions`, and `sound_direction` in `studio_status(include_details=True)` and CLI `nlm studio status --full --json`.\n\n### Fixed\n\n- **Immersive Audio duration parsing:** Fixed `duration_seconds` extraction in `StudioMixin._parse_studio_artifact` to fall back to `audio_options[6][0]` (`[seconds, nanos]`) used by Immersive Audio artifacts (classic audio uses `audio_options[9][0]`).\n\n**Full Changelog**: https://github.com/jacob-bd/gemini-notebook-mcp-cli/compare/v0.20.0...v0.20.1"
 }
