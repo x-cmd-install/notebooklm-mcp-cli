@@ -14,14 +14,14 @@ x install notebooklm-mcp-cli
 
 ## Code insight
 
-Total: **84,782** lines of code across **393** files in the top 5 languages.
+Total: **85,077** lines of code across **393** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 84,618 | 3,036 | 16,327 | 345 |
+| Python | 84,913 | 3,038 | 16,383 | 345 |
 | Json | 84 | 0 | 0 | 2 |
 | Toml | 80 | 5 | 13 | 1 |
-| Markdown | 0 | 10,593 | 4,485 | 45 |
+| Markdown | 0 | 10,627 | 4,494 | 45 |
 
 ## Source
 
@@ -30,34 +30,34 @@ Total: **84,782** lines of code across **393** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.20.1` (2026-12-15)
-- **Last commit**: 2026-12-15
+- **Latest**: `v0.20.3` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 6,749 · **Forks**: 1,005 · **Open issues**: 196 · **Contributors**: 71
+- **Stars**: 6,752 · **Forks**: 1,006 · **Open issues**: 196 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 197 · **Open PRs**: 0 · **Closed issues**: 195 · **Open issues**: 1 · **Commits**: 1078
+- **Releases**: 185 · **Merged PRs**: 197 · **Open PRs**: 0 · **Closed issues**: 196 · **Open issues**: 0 · **Commits**: 1081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 23 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 35 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 68 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 37 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 70 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [notebooklm-mcp-0.20.1.mcpb](https://github.com/jacob-bd/notebooklm-mcp-cli/releases/download/v0.20.1/notebooklm-mcp-0.20.1.mcpb) | 2.6 KiB | `other` |
+| [notebooklm-mcp-0.20.3.mcpb](https://github.com/jacob-bd/notebooklm-mcp-cli/releases/download/v0.20.3/notebooklm-mcp-0.20.3.mcpb) | 2.6 KiB | `other` |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for notebooklm-mcp-cli lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:40:13Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:30:12Z._
