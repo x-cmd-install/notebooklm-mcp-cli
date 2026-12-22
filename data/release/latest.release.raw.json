@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/490526109",
-  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/490526109/assets",
-  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/490526109/assets{?name,label}",
-  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.21.0",
-  "id": 490526109,
+  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/491993335",
+  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/491993335/assets",
+  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/491993335/assets{?name,label}",
+  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.21.2",
+  "id": 491993335,
   "author": {
     "login": "jacob-bd",
     "id": 47641890,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQtfMFM4dPNWd",
-  "tag_name": "v0.21.0",
+  "node_id": "RE_kwDOQtfMFM4dUzj3",
+  "tag_name": "v0.21.2",
   "target_commitish": "main",
-  "name": "v0.21.0",
+  "name": "v0.21.2 — MCP confirmation gates and file upload hardening",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-21T00:02:14Z",
-  "updated_at": "2026-12-21T00:04:33Z",
-  "published_at": "2026-12-21T00:02:17Z",
+  "created_at": "2026-12-21T23:03:25Z",
+  "updated_at": "2026-12-21T23:16:19Z",
+  "published_at": "2026-12-21T23:14:16Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/913135005",
-      "id": 913135005,
-      "node_id": "RA_kwDOQtfMFM42bVWd",
-      "name": "notebooklm-mcp-0.21.0.mcpb",
+      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/918396165",
+      "id": 918396165,
+      "node_id": "RA_kwDOQtfMFM42vZ0F",
+      "name": "notebooklm-mcp-0.21.2.mcpb",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,15 +65,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2617,
-      "digest": "sha256:bc989d5f72c561b4ed47011196293bb579165d94a95fc3edb120745d0c9bfb27",
+      "size": 2615,
+      "digest": "sha256:2dae886786f2695ecabaece2b994fe7f669e36a0978d28d795b7b0280497e098",
       "download_count": 5,
-      "created_at": "2026-12-21T00:04:33Z",
-      "updated_at": "2026-12-21T00:04:33Z",
-      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.21.0/notebooklm-mcp-0.21.0.mcpb"
+      "created_at": "2026-12-21T23:16:18Z",
+      "updated_at": "2026-12-21T23:16:19Z",
+      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.21.2/notebooklm-mcp-0.21.2.mcpb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.21.0",
-  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.21.0",
-  "body": "## Added\n\n- **Native Sites Studio artifact alignment (`site`):**\n  - **Optional prompt support:** Removed the required-prompt gate in `services/studio.py`, `nlm site create`, `nlm create site`, and MCP `studio_create(artifact_type=\"site\")` so Sites match Gemini Notebook's native **Sites** Studio tile (`aria-required=\"false\"`). Leave `--focus` / `focus_prompt` empty for an auto-designed Site, or pass a creative brief for custom interactive apps.\n  - **Full \"View prompt and sources\" details (`site_language` + terminal Details block):** Extracted `site_language` (`artifact[24][5][2]`) into `studio_status`, `ArtifactInfo`, and `JsonFormatter`. Updated `TableFormatter` (`nlm studio status --full`) to fall back to `artifact_url` in the URL column and print a clean, Rich-escaped **Details** block with untruncated `URL`, `Prompt`, `Sources`, `Language`, and `Filename`.\n  - **Full Studio lifecycle parity & documentation:** Verified and documented Sites creation (with and without prompt), inspecting prompt/sources/language/filename/direct link, renaming (`nlm studio rename` / `studio_status(action=\"rename\")`), downloading (`nlm download site` and `nlm download all --types site`), sharing direct `artifact_url` links (`nlm share ... --artifact-id`), and deleting across CLI docs, MCP guides, `API_REFERENCE.md`, `MCP_CLI_TEST_PLAN.md`, and bundled `SKILL.md` / reference guides.\n\n## Fixed\n\n- **Clean errors for bad cookie files in `nlm login --manual --file`:** Directories, non-UTF-8/binary files, and unreadable files now raise clean `AuthenticationError` messages with hints instead of raw tracebacks, and UTF-8 BOM files (such as Windows Notepad exports) parse cleanly while preserving pipe input (`--file <(pbpaste)`, `/dev/stdin`). Thanks to [@vinilpolepalli](https://github.com/vinilpolepalli) for contributing the fix ([#454](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/454)).\n- **Type-10 metadata guard & Rich markup safety:** Restricted type-10 `site_options` parsing strictly to `site` artifacts (preventing non-site Excel/file exports from reading bogus prompt/language fields) and escaped all `TableFormatter` cells and `None` fields cleanly."
+  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.21.2",
+  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.21.2",
+  "body": "# v0.21.2 • MCP confirmation gates and file upload hardening\n\nUpgrade to **0.21.2** and restart any running MCP servers. For a uv tool installation, run `uv tool upgrade notebooklm-mcp-cli`.\n\n### Security\n\n- **Pipeline deletion bypass & batch/pipeline Studio gates (Medium, CVSS 6.4):** Removed `notebook_delete` from `pipeline` actions and rejected it across creation and execution (including pre-existing YAML files on disk) so irreversible deletion requires `notebook_delete(confirm=True)` or `batch(action=\"delete\", confirm=True)`. Enforced `confirm=True` on `services.notebooks.delete_notebook`, `pipeline(action=\"run\")` when pipelines include Studio steps, and `batch(action=\"studio\")`, and prevented `pipeline(action=\"create\")` from silently overwriting existing user pipelines unless `overwrite=True` is set. See [GHSA-ffp8-f3rp-pf5j](https://github.com/jacob-bd/gemini-notebook-mcp-cli/security/advisories/GHSA-ffp8-f3rp-pf5j).\n- **MCP sharing confirmation gates (Medium, CVSS 5.4):** Added `confirm=True` gates to `notebook_share_public(is_public=True)` and `notebook_share_invite` (at both MCP and service layers), returning a `confirmation_required` preview with target details and zero RPC calls until confirmed. Disabling public access (`is_public=False`) remains friction-free. See [GHSA-8g5h-fm8g-w8jj](https://github.com/jacob-bd/gemini-notebook-mcp-cli/security/advisories/GHSA-8g5h-fm8g-w8jj).\n- **MCP local file upload confirmation & sensitive-path blocklist (Medium, CVSS 5.3):** MCP `source_add(source_type=\"file\")` now requires `confirm=True` and previews the canonical resolved file path before reading or uploading (URL, text, Drive, and CLI uploads are unchanged). Sensitive directories and system paths (`.ssh`, `.aws`, `.gnupg`, `.config`, `.notebooklm-mcp-cli`, `/etc`, `.env*`, etc.) are always blocked on resolved paths, canonical resolved paths are passed directly to upload, and `NOTEBOOKLM_ALLOWED_FILE_DIRS` remains available for strict directory confinement (with a startup warning when unset in HTTP/SSE mode). See [GHSA-q745-47p7-xv6p](https://github.com/jacob-bd/gemini-notebook-mcp-cli/security/advisories/GHSA-q745-47p7-xv6p).\n\n### Credits\n\nThanks to [@muyeyy](https://github.com/muyeyy) for privately reporting these three vulnerabilities.\n"
 }
