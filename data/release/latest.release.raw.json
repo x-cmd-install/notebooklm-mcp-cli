@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/491993335",
-  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/491993335/assets",
-  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/491993335/assets{?name,label}",
-  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.21.2",
-  "id": 491993335,
+  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/496909043",
+  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/496909043/assets",
+  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/496909043/assets{?name,label}",
+  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.21.3",
+  "id": 496909043,
   "author": {
     "login": "jacob-bd",
     "id": 47641890,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQtfMFM4dUzj3",
-  "tag_name": "v0.21.2",
+  "node_id": "RE_kwDOQtfMFM4dnjrz",
+  "tag_name": "v0.21.3",
   "target_commitish": "main",
-  "name": "v0.21.2 — MCP confirmation gates and file upload hardening",
+  "name": "v0.21.3 — Gemini desktop app setup, CDP login metadata fix & wizard UX",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-21T23:03:25Z",
-  "updated_at": "2026-12-21T23:16:19Z",
-  "published_at": "2026-12-21T23:14:16Z",
+  "created_at": "2026-12-25T03:58:35Z",
+  "updated_at": "2026-12-25T04:00:49Z",
+  "published_at": "2026-12-25T03:58:38Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/918396165",
-      "id": 918396165,
-      "node_id": "RA_kwDOQtfMFM42vZ0F",
-      "name": "notebooklm-mcp-0.21.2.mcpb",
+      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/938408273",
+      "id": 938408273,
+      "node_id": "RA_kwDOQtfMFM437vlR",
+      "name": "notebooklm-mcp-0.21.3.mcpb",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,15 +65,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2615,
-      "digest": "sha256:2dae886786f2695ecabaece2b994fe7f669e36a0978d28d795b7b0280497e098",
-      "download_count": 8,
-      "created_at": "2026-12-21T23:16:18Z",
-      "updated_at": "2026-12-21T23:16:19Z",
-      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.21.2/notebooklm-mcp-0.21.2.mcpb"
+      "size": 2616,
+      "digest": "sha256:3a0a1e558d50ec1f856d30a95174b7f3d47c06f43c6a2f57940bdac81153f8ac",
+      "download_count": 1,
+      "created_at": "2026-12-25T04:00:48Z",
+      "updated_at": "2026-12-25T04:00:49Z",
+      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.21.3/notebooklm-mcp-0.21.3.mcpb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.21.2",
-  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.21.2",
-  "body": "# v0.21.2 • MCP confirmation gates and file upload hardening\n\nUpgrade to **0.21.2** and restart any running MCP servers. For a uv tool installation, run `uv tool upgrade notebooklm-mcp-cli`.\n\n### Security\n\n- **Pipeline deletion bypass & batch/pipeline Studio gates (Medium, CVSS 6.4):** Removed `notebook_delete` from `pipeline` actions and rejected it across creation and execution (including pre-existing YAML files on disk) so irreversible deletion requires `notebook_delete(confirm=True)` or `batch(action=\"delete\", confirm=True)`. Enforced `confirm=True` on `services.notebooks.delete_notebook`, `pipeline(action=\"run\")` when pipelines include Studio steps, and `batch(action=\"studio\")`, and prevented `pipeline(action=\"create\")` from silently overwriting existing user pipelines unless `overwrite=True` is set. See [GHSA-ffp8-f3rp-pf5j](https://github.com/jacob-bd/gemini-notebook-mcp-cli/security/advisories/GHSA-ffp8-f3rp-pf5j).\n- **MCP sharing confirmation gates (Medium, CVSS 5.4):** Added `confirm=True` gates to `notebook_share_public(is_public=True)` and `notebook_share_invite` (at both MCP and service layers), returning a `confirmation_required` preview with target details and zero RPC calls until confirmed. Disabling public access (`is_public=False`) remains friction-free. See [GHSA-8g5h-fm8g-w8jj](https://github.com/jacob-bd/gemini-notebook-mcp-cli/security/advisories/GHSA-8g5h-fm8g-w8jj).\n- **MCP local file upload confirmation & sensitive-path blocklist (Medium, CVSS 5.3):** MCP `source_add(source_type=\"file\")` now requires `confirm=True` and previews the canonical resolved file path before reading or uploading (URL, text, Drive, and CLI uploads are unchanged). Sensitive directories and system paths (`.ssh`, `.aws`, `.gnupg`, `.config`, `.notebooklm-mcp-cli`, `/etc`, `.env*`, etc.) are always blocked on resolved paths, canonical resolved paths are passed directly to upload, and `NOTEBOOKLM_ALLOWED_FILE_DIRS` remains available for strict directory confinement (with a startup warning when unset in HTTP/SSE mode). See [GHSA-q745-47p7-xv6p](https://github.com/jacob-bd/gemini-notebook-mcp-cli/security/advisories/GHSA-q745-47p7-xv6p).\n\n### Credits\n\nThanks to [@muyeyy](https://github.com/muyeyy) for privately reporting these three vulnerabilities.\n"
+  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.21.3",
+  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.21.3",
+  "body": "# v0.21.3 • Gemini desktop app setup, CDP login metadata fix & wizard UX\n\nUpgrade to **0.21.3** and restart any running MCP servers. For a uv tool installation, run `uv tool upgrade notebooklm-mcp-cli`.\n\n### Added\n\n- **Gemini desktop app guided Local MCP setup:** Added **Gemini desktop app** under **Manual setup** in `nlm setup` → **Add the MCP** (and directly via `nlm setup add gemini-app`, `gemini-desktop`, or `gemini`). Prints step-by-step instructions (`Customize > Connectors > click \"+ Custom\"` → `Local MCP`), lets you choose any connector name (`GeminiNotebookMCP` suggested), resolves and copies your full Mac or Windows `notebooklm-mcp` path to the clipboard, reminds you to check **Allow full file access**, and offers one-click generation of the universal Gemini skill zip (`Customize > Skills > Add`) without extra prompts.\n- **Wizard UX improvements:** Moved **Already connected** tools to the bottom of the connect picker in green text so actionable tools and **Manual setup** appear first.\n- **README demos:** Added the Comic Overviews video as the first entry in the demo section.\n\n### Removed\n\n- **Gemini CLI support:** Removed Gemini CLI from `nlm setup`, `nlm skill`, `nlm doctor`, and documentation to avoid confusion with the Gemini desktop app and drop maintenance for the retired CLI.\n\n### Fixed\n\n- **CDP login streamed metadata extraction (#456, #457):** `extract_cookies_from_page()` now waits briefly (up to a 10-second grace period or `document.readyState == \"complete\"`) for streamed account email (`oPEP7c`) and build label (`cfb2h`) chunks to arrive after the CSRF token and valid cookies, re-validates on page completion, bounds the CDP readiness check timeout, and preserves the valid authenticated snapshot on timeout or disconnect.\n\n### Credits\n\nThanks to [@Nihiliaan](https://github.com/Nihiliaan) for reporting, implementing, and live-verifying the CDP login metadata fix (#456, #457).\n"
 }
