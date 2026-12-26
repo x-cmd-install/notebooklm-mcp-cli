@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2616,
       "digest": "sha256:3a0a1e558d50ec1f856d30a95174b7f3d47c06f43c6a2f57940bdac81153f8ac",
-      "download_count": 1,
+      "download_count": 11,
       "created_at": "2026-12-25T04:00:48Z",
       "updated_at": "2026-12-25T04:00:49Z",
       "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.21.3/notebooklm-mcp-0.21.3.mcpb"
