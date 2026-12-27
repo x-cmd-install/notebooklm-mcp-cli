@@ -36,22 +36,22 @@ Total: **87,249** lines of code across **397** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,784 · **Forks**: 1,016 · **Open issues**: 197 · **Contributors**: 73
+- **Stars**: 6,792 · **Forks**: 1,020 · **Open issues**: 197 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 199 · **Open PRs**: 3 · **Closed issues**: 197 · **Open issues**: 0 · **Commits**: 1093
+- **Releases**: 189 · **Merged PRs**: 199 · **Open PRs**: 5 · **Closed issues**: 197 · **Open issues**: 0 · **Commits**: 1093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 27 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 38 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 74 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 38 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 74 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -68,4 +68,4 @@ Install metadata for notebooklm-mcp-cli lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:19:02Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:07:16Z._
