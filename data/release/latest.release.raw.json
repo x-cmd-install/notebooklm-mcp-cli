@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/499590609",
-  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/499590609/assets",
-  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/499590609/assets{?name,label}",
-  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.21.4",
-  "id": 499590609,
+  "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/501151796",
+  "assets_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/501151796/assets",
+  "upload_url": "https://uploads.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/501151796/assets{?name,label}",
+  "html_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.21.5",
+  "id": 501151796,
   "author": {
     "login": "jacob-bd",
     "id": 47641890,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQtfMFM4dxyXR",
-  "tag_name": "v0.21.4",
+  "node_id": "RE_kwDOQtfMFM4d3vg0",
+  "tag_name": "v0.21.5",
   "target_commitish": "main",
-  "name": "v0.21.4 • Safer batch selection and accurate terminal output",
+  "name": "v0.21.5 • Safer chat deletion and Windows file uploads",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-27T13:37:13Z",
-  "updated_at": "2026-12-27T13:39:28Z",
-  "published_at": "2026-12-27T13:37:16Z",
+  "created_at": "2026-12-28T16:30:29Z",
+  "updated_at": "2026-12-28T16:32:48Z",
+  "published_at": "2026-12-28T16:30:32Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/952446360",
-      "id": 952446360,
-      "node_id": "RA_kwDOQtfMFM44xS2Y",
-      "name": "notebooklm-mcp-0.21.4.mcpb",
+      "url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/releases/assets/959594592",
+      "id": 959594592,
+      "node_id": "RA_kwDOQtfMFM45MkBg",
+      "name": "notebooklm-mcp-0.21.5.mcpb",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -66,14 +66,14 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 2616,
-      "digest": "sha256:0a20b317fda6e96de1cd9a7f3207deea15dc42d7c59cb582c15b35d1b90c01c7",
-      "download_count": 4,
-      "created_at": "2026-12-27T13:39:28Z",
-      "updated_at": "2026-12-27T13:39:28Z",
-      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.21.4/notebooklm-mcp-0.21.4.mcpb"
+      "digest": "sha256:c6ec858000a5029183fc8ac35327b9e6b15d513c407888f3cd7f2768c4a1ac13",
+      "download_count": 9,
+      "created_at": "2026-12-28T16:32:47Z",
+      "updated_at": "2026-12-28T16:32:48Z",
+      "browser_download_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/download/v0.21.5/notebooklm-mcp-0.21.5.mcpb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.21.4",
-  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.21.4",
-  "body": "Upgrade with `uv tool upgrade notebooklm-mcp-cli` and restart any running MCP servers.\n\nIf you use a space to separate two tags in a batch or cross-notebook command, switch to a comma. For example, `--tags \"ai,research\"` matches either tag. Use `--tags \"ai research\"` for the single two-word tag.\n\n### Fixed\n\n- **Multi-word notebook tags.** `nlm tag select` and MCP tag searches now recognize complete phrases as well as individual words. Batch operations and cross-notebook queries match any whole tag in the comma-separated list, ignoring case. Selecting `machine learning` no longer includes notebooks tagged only `machine` or `learning`.\n- **Terminal output.** Answers, source text, titles, and URLs keep literal text such as `[tool.ruff]`, `[/INST]`, and `:x:`. This also covers chat transcripts, cross-notebook and batch results, notes, labels, tags, research reports, and Studio details. JSON output is unchanged.\n- **RPC overrides.** `NOTEBOOKLM_RPC_OVERRIDES` trims surrounding whitespace and skips blank keys and invalid values while applying valid entries. Diagnostics omit override values and unrecognized keys.\n\n### Changed\n\n- **Batch deletion.** The interactive CLI lists notebook names and IDs before asking for confirmation. MCP returns the selection for review when called without confirmation. Pass the returned `approved_ids` with `confirm=True` to stop deletion if the selection has changed. The CLI checks this automatically after an interactive confirmation. The existing `--confirm` flag still skips the prompt.\n- **Release automation.** Updated the GitHub action that uploads the desktop extension from 3.0.5 to 3.0.6.\n\n### Security\n\n- **Base URL validation.** `NOTEBOOKLM_BASE_URL` accepts only approved HTTPS hosts, with an optional `:443` and trailing slash. Credentials, other ports, paths, query strings, and fragments are rejected without echoing the supplied URL in errors.\n\n### Credits\n\nThanks to [@kresnapandu](https://github.com/kresnapandu) for multi-word tag matching ([#458](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/458)), [@Luckycat133](https://github.com/Luckycat133) for RPC override validation ([#459](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/459)) and base URL validation ([#460](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/460)), and [@hichembenamara](https://github.com/hichembenamara) for the terminal formatting fix ([#461](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/461)). Dependabot supplied the release workflow update ([#455](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/455)).\n"
+  "tarball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/tarball/v0.21.5",
+  "zipball_url": "https://api.github.com/repos/jacob-bd/gemini-notebook-mcp-cli/zipball/v0.21.5",
+  "body": "Upgrade with `uv tool upgrade notebooklm-mcp-cli` and restart any running MCP servers.\n\n### Fixed\n\n- **Notebook aliases in the CLI.** `nlm chats`, `nlm tag add`, `nlm tag remove`, and `nlm pipeline run` now use the notebook ID saved for an alias. Previously, a chat command could match the alias against an unrelated notebook title and delete the wrong chat history. The interactive deletion prompt now shows the resolved ID for a saved alias.\n- **Windows uploads.** The CLI and MCP server accept files from ordinary Windows folders such as `C:\\dev`, `C:\\etc`, `C:\\proc`, and `C:\\sys` again. The corresponding system directories on Linux and macOS remain blocked.\n\n### Security\n\n- **Windows file uploads.** The CLI and MCP server apply stricter checks to local file paths. Use a standard Windows path when adding a file. MCP uploads still require confirmation.\n\n### Credits\n\nThanks to [@hichembenamara](https://github.com/hichembenamara) for fixing notebook aliases ([#462](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/462)) and [@jinwovo](https://github.com/jinwovo) for reporting and fixing the Windows upload regression ([#463](https://github.com/jacob-bd/gemini-notebook-mcp-cli/issues/463), [#464](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/464)) and privately reporting the security issue.\n"
 }
